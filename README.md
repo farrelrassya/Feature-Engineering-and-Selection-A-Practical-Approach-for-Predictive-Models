@@ -7,7 +7,7 @@
 Notebooks that follow the book by Max Kuhn and Kjell Johnson,<br>
 from the first straight line to finding the predictors that matter. Written for people who are learning this for the first time.
 
-[![Chapters](https://img.shields.io/badge/chapters-6%20of%2012-f2a600)](#the-notebooks)
+[![Chapters](https://img.shields.io/badge/chapters-7%20of%2012-f2a600)](#the-notebooks)
 [![Runs on Colab](https://img.shields.io/badge/Google%20Colab-no%20GPU%20needed-F9AB00?logo=googlecolab&logoColor=white)](#getting-started)
 [![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](#getting-started)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
@@ -38,8 +38,9 @@ The same information can help a model or be useless to it. The form decides: a d
 | 4 | [Exploratory Visualizations](04.Exploratory_Visualizations.ipynb) | Which plot answers which question, and how the mistakes of a model point to the next predictor | 2 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/04.Exploratory_Visualizations.ipynb) |
 | 5 | [Encoding Categorical Predictors](05.Encoding_Categorical_Predictors.ipynb) | Turning words into numbers: dummy variables, hashing, effect encoding, embeddings, text | 3 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/05.Encoding_Categorical_Predictors.ipynb) |
 | 6 | [Engineering Numeric Predictors](06.Engineering_Numeric_Predictors.ipynb) | Bending, splitting and condensing numbers: Box-Cox, splines, PCA and its relatives, autoencoders | 7 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/06.Engineering_Numeric_Predictors.ipynb) |
+| 7 | [Detecting Interaction Effects](07.Detecting_Interaction_Effects.ipynb) | When two predictors only make sense together, and how to find the few pairs that matter | 3 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/07.Detecting_Interaction_Effects.ipynb) |
 
-**Still to come:** 7 Detecting Interaction Effects, 8 Handling Missing Data, 9 Working with Profile Data, 10 Feature Selection Overview, 11 Greedy Search Methods, 12 Global Search Methods.
+**Still to come:** 8 Handling Missing Data, 9 Working with Profile Data, 10 Feature Selection Overview, 11 Greedy Search Methods, 12 Global Search Methods.
 
 ## Getting started
 
@@ -80,6 +81,7 @@ Read the chapters in order if the topic is new to you. Chapter 3 is the foundati
 | know whether an improvement is real or luck | 3 → 2 |
 | work with categories or text | 3 → 5 |
 | work with skewed, curved or strongly correlated numbers | 3 → 6 |
+| find predictors that only work together | 3 → 7 |
 
 You need school mathematics and a rough idea of what a regression is. The rest is explained when it first appears.
 
@@ -95,6 +97,7 @@ The numbers below were measured in the notebooks. Run them and check.
 | What do you gain by looking at the mistakes of a model? | A forgotten predictor. With the holidays, the error fell from **2.66** to **1.57** | [4](04.Exploratory_Visualizations.ipynb) |
 | Can pure noise look like a good predictor? | Yes. Encoded with the rows it was tested on, it reached an AUC of **0.75**. Done correctly: **0.50** | [5](05.Encoding_Categorical_Predictors.ipynb) |
 | What happens when you cut a number into bins? | Without any real connection, **1 in 5** data sets showed an R squared of 20% or more | [6](06.Engineering_Numeric_Predictors.ipynb) |
+| Do hundreds of interactions help more than two? | Not here. Two chosen pairs lowered the test error from **0.0713** to **0.0681**. A lasso with all 890 products stayed at **0.0715** | [7](07.Detecting_Interaction_Effects.ipynb) |
 
 These are small experiments, made for learning. They are not benchmarks.
 
