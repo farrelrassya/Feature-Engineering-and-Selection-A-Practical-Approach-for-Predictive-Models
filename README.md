@@ -7,7 +7,7 @@
 Notebooks that follow the book by Max Kuhn and Kjell Johnson,<br>
 from the first straight line to finding the predictors that matter. Written for people who are learning this for the first time.
 
-[![Chapters](https://img.shields.io/badge/chapters-10%20of%2012-f2a600)](#the-notebooks)
+[![Chapters](https://img.shields.io/badge/chapters-11%20of%2012-f2a600)](#the-notebooks)
 [![Runs on Colab](https://img.shields.io/badge/Google%20Colab-no%20GPU%20needed-F9AB00?logo=googlecolab&logoColor=white)](#getting-started)
 [![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](#getting-started)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
@@ -42,8 +42,9 @@ The same information can help a model or be useless to it. The form decides: a d
 | 8 | [Handling Missing Data](08.Handling_Missing_Data.ipynb) | Why values are missing, how to see patterns in the gaps, and when to delete, mark or fill them | 5 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/08.Handling_Missing_Data.ipynb) |
 | 9 | [Working with Profile Data](09.Working_with_Profile_Data.ipynb) | Turning thousands of neighboring measurements into predictors, and testing the model on units it has never seen | 8 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/09.Working_with_Profile_Data.ipynb) |
 | 10 | [Feature Selection Overview](10.Feature_Selection_Overview.ipynb) | Why and how to remove predictors, which models suffer from useless ones, and how a careless selection fools you | 13 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/10.Feature_Selection_Overview.ipynb) |
+| 11 | [Greedy Search Methods](11.Greedy_Search_Methods.ipynb) | Scoring predictors one by one, recursive feature elimination, and why stepwise selection fools you | 16 min | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/farrelrassya/Feature-Engineering-and-Selection-A-Practical-Approach-for-Predictive-Models/blob/main/11.Greedy_Search_Methods.ipynb) |
 
-**Still to come:** 11 Greedy Search Methods, 12 Global Search Methods.
+**Still to come:** 12 Global Search Methods.
 
 ## Getting started
 
@@ -87,7 +88,7 @@ Read the chapters in order if the topic is new to you. Chapter 3 is the foundati
 | find predictors that only work together | 3 → 7 |
 | deal with gaps in a table | 3 → 8 |
 | work with sensor data, spectra or repeated measurements | 3 → 6 → 9 |
-| have many columns and few rows | 3 → 7 → 10 |
+| have many columns and few rows | 3 → 10 → 11 |
 
 You need school mathematics and a rough idea of what a regression is. The rest is explained when it first appears.
 
@@ -107,6 +108,7 @@ The numbers below were measured in the notebooks. Run them and check.
 | Can you trust a table without gaps? | Not always. Closed train stations were recorded as **0 rides** for months, and no search for missing values finds them | [8](08.Handling_Missing_Data.ipynb) |
 | Better model or better preparation, once more? | On raw spectra the errors of four models ranged from **3.0** to **6.5**. After the preparation all four were between **2.6** and **3.2** | [9](09.Working_with_Profile_Data.ipynb) |
 | Can you classify people with random numbers? | It looks like it. With 300 of 10,000 random columns, chosen on all rows, the accuracy was **100%**. Chosen inside the resampling: **49%** | [10](10.Feature_Selection_Overview.ipynb) |
+| Can you trust the R squared after stepwise selection? | No. With 50 useless predictors, the final model claimed an R squared of **0.31**. On new rows it was **-0.43**, worse than a plain average | [11](11.Greedy_Search_Methods.ipynb) |
 
 These are small experiments, made for learning. They are not benchmarks.
 
